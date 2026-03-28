@@ -454,3 +454,10 @@ If you find EchoMirror Butler helpful, please give it a ⭐ on GitHub!
 *Wellness is better together — gift, compete, reflect, and grow.*
 
 </div>
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-28
